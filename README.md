@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I’m Prem 👋  
 
-<!--
-**kattapremkumar/kattapremkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Strategy & Business Analyst with hands on experience driving real commercial outcomes not just academic case studies.
 
-Here are some ideas to get you started:
+- Delivered **38% business growth** by leading pricing, inventory, and customer strategy for a retail SME  
+- Drove **17% sales uplift** by diagnosing performance gaps and executing data backed commercial strategy  
+- Strong in **market analysis, financial modeling, and decision support**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+- **Data & Analytics:** Python, SQL, Tableau, SPSS, Advanced Excel  
+- **Strategy:** Market sizing, competitor analysis, customer segmentation, risk assessment  
+- **Business Impact:** Revenue growth, pricing strategy, operational optimization  
+
+
